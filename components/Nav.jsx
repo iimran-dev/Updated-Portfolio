@@ -48,9 +48,9 @@ export function Nav() {
   };
 
   return (
-    <header className="fixed top-4 sm:top-6 left-0 right-0 z-50 flex justify-center px-4 pointer-events-none">
+    <header className="fixed top-3 sm:top-6 left-0 right-0 z-50 flex justify-center px-3 sm:px-4 pointer-events-none">
       <nav
-        className={`pointer-events-auto w-full max-w-[560px] sm:max-w-[600px] h-12 sm:h-13.5 rounded-full backdrop-blur-xl backdrop-saturate-150 border transition-all duration-300 flex items-center justify-between pl-4 sm:pl-7 pr-0 overflow-hidden ${
+        className={`pointer-events-auto w-full max-w-[560px] sm:max-w-[600px] h-11 sm:h-13.5 rounded-full backdrop-blur-xl backdrop-saturate-150 border transition-all duration-300 flex items-center justify-between pl-3 sm:pl-7 pr-0 overflow-hidden ${
           scrolled
             ? "bg-white/40 border-black/10 shadow-[inset_0_1px_1px_rgba(255,255,255,0.9),0_12px_36px_rgba(0,0,0,0.08)]"
             : "bg-white/20 border-black/[0.08] shadow-[inset_0_1px_1px_rgba(255,255,255,0.7),0_6px_24px_rgba(0,0,0,0.04)]"
@@ -97,7 +97,7 @@ export function Nav() {
         )}
 
         {/* Center Nav Links */}
-        <div className="flex items-center gap-4 sm:gap-7">
+        <div className="flex items-center gap-2.5 sm:gap-7">
           {NAV_LINKS.map((link) => {
             const isActive =
               (link.id === "about" && isAboutPage) ||
@@ -131,7 +131,7 @@ export function Nav() {
           <a
             href="#contact"
             onClick={(e) => handleScrollTo(e, "#contact")}
-            className="group self-stretch flex items-center gap-1.5 sm:gap-2 rounded-l-full bg-[#111111] text-[#FFFFFF] hover:bg-[#222222] active:bg-[#000000] px-4 sm:px-6 text-xs sm:text-[13px] font-medium transition-colors duration-200 focus-visible:outline-none shrink-0"
+            className="group self-stretch flex items-center gap-1 sm:gap-2 rounded-l-full bg-[#111111] text-[#FFFFFF] hover:bg-[#222222] active:bg-[#000000] px-3 sm:px-6 text-xs sm:text-[13px] font-medium transition-colors duration-200 focus-visible:outline-none shrink-0"
           >
             <span>Contact</span>
             <ArrowRight
@@ -143,7 +143,7 @@ export function Nav() {
         ) : (
           <Link
             href="/#contact"
-            className="group self-stretch flex items-center gap-1.5 sm:gap-2 rounded-l-full bg-[#111111] text-[#FFFFFF] hover:bg-[#222222] active:bg-[#000000] px-4 sm:px-6 text-xs sm:text-[13px] font-medium transition-colors duration-200 focus-visible:outline-none shrink-0"
+            className="group self-stretch flex items-center gap-1 sm:gap-2 rounded-l-full bg-[#111111] text-[#FFFFFF] hover:bg-[#222222] active:bg-[#000000] px-3 sm:px-6 text-xs sm:text-[13px] font-medium transition-colors duration-200 focus-visible:outline-none shrink-0"
           >
             <span>Contact</span>
             <ArrowRight

@@ -69,7 +69,7 @@ export default async function ProjectDetailPage({ params }) {
               </p>
             </div>
 
-            {/* Unified Metadata Strip: Role, Timeline, Status & Direct Live CTA */}
+            {/* Unified Metadata Strip */}
             <div className="mt-8 pt-6 border-t border-[#DDDDD8] flex flex-wrap items-center justify-between gap-y-4 gap-x-8">
               <div className="flex flex-wrap items-center gap-6 sm:gap-10">
                 <div>
@@ -143,130 +143,58 @@ export default async function ProjectDetailPage({ params }) {
           )}
 
           {/* ========================================================================= */}
-          {/* 03 — EDITORIAL NARRATIVE & CONTEXT: Asymmetric 2-Column Layout            */}
+          {/* 03 — EDITORIAL STORY & OUTCOME: Minimal, Focused & Title-Free             */}
           {/* ========================================================================= */}
           <section className="border-t border-[#DDDDD8] py-12 sm:py-16">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
 
-              {/* Main Narrative Column */}
-              <div className="lg:col-span-7 space-y-4">
-                <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block">
-                  Project Context
-                </span>
-                <p className="text-base sm:text-lg text-[#222222] font-normal leading-relaxed">
+              {/* Left Column: Direct Project Narrative & Tech Badges */}
+              <div className={`${project.outcome ? "lg:col-span-7" : "lg:col-span-12"} space-y-6`}>
+                <p className="text-base sm:text-lg lg:text-xl text-[#222222] font-normal leading-relaxed">
                   {project.overview}
                 </p>
+
+                {/* Minimal Technology Badges */}
+                {project.technologies && project.technologies.length > 0 && (
+                  <div className="flex flex-wrap gap-2 pt-2">
+                    {project.technologies.map((tech) => (
+                      <span
+                        key={tech}
+                        className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#FFFFFF] border border-[#DDDDD8] text-xs font-medium text-[#222222] shadow-2xs"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
 
-              {/* Supporting Challenge & Objective Card */}
-              {(project.problemStatement || project.objective) && (
-                <div className="lg:col-span-5 bg-[#FFFFFF] rounded-2xl border border-[#DDDDD8] p-6 sm:p-7 space-y-5 shadow-2xs">
-                  {project.problemStatement && (
-                    <div className="space-y-1.5">
-                      <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block">
-                        The Challenge
-                      </span>
-                      <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
-                        {project.problemStatement}
-                      </p>
-                    </div>
-                  )}
-
-                  {project.problemStatement && project.objective && (
-                    <div className="border-t border-[#EAEAE5]" />
-                  )}
-
-                  {project.objective && (
-                    <div className="space-y-1.5">
-                      <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block">
-                        The Objective
-                      </span>
-                      <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
-                        {project.objective}
-                      </p>
-                    </div>
-                  )}
-                </div>
-              )}
-
-            </div>
-          </section>
-
-          {/* ========================================================================= */}
-          {/* 04 — IMPACT & TECH STACK: Balanced Minimalist Bento                       */}
-          {/* ========================================================================= */}
-          <section className="border-t border-[#DDDDD8] py-12 sm:py-16">
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-stretch">
-
-              {/* Metric & Outcome Card */}
+              {/* Right Column: Quantitative Impact / Outcome Card */}
               {project.outcome && (
-                <div className="md:col-span-6 bg-[#FFFFFF] rounded-2xl border border-[#DDDDD8] p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-2xs">
-                  <div>
-                    <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block mb-3">
-                      Outcome & Impact
-                    </span>
-                    {project.outcome.metric && (
-                      <div className="mb-2">
-                        <div className="text-4xl sm:text-5xl font-light text-[#111111] tracking-tight">
-                          {project.outcome.metric}
-                        </div>
-                        {project.outcome.metricLabel && (
-                          <span className="text-xs font-mono uppercase tracking-wider text-[#666666] block mt-1">
-                            {project.outcome.metricLabel}
-                          </span>
-                        )}
+                <div className="lg:col-span-5 bg-[#FFFFFF] rounded-2xl border border-[#DDDDD8] p-6 sm:p-8 space-y-4 shadow-2xs">
+                  {project.outcome.metric && (
+                    <div>
+                      <div className="text-4xl sm:text-5xl font-light text-[#111111] tracking-tight">
+                        {project.outcome.metric}
                       </div>
-                    )}
-                  </div>
+                      {project.outcome.metricLabel && (
+                        <span className="text-xs font-mono uppercase tracking-wider text-[#666666] block mt-1">
+                          {project.outcome.metricLabel}
+                        </span>
+                      )}
+                    </div>
+                  )}
                   <p className="text-xs sm:text-sm text-[#555555] leading-relaxed border-t border-[#EAEAE5] pt-4">
                     {project.outcome.description}
                   </p>
                 </div>
               )}
 
-              {/* Technologies & Key Capabilities */}
-              <div className={`${project.outcome ? "md:col-span-6" : "md:col-span-12"} bg-[#FFFFFF] rounded-2xl border border-[#DDDDD8] p-6 sm:p-8 flex flex-col justify-between space-y-6 shadow-2xs`}>
-                <div>
-                  <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block mb-4">
-                    Technologies & Architecture
-                  </span>
-
-                  {/* Clean Pill Badges */}
-                  <div className="flex flex-wrap gap-2">
-                    {project.technologies?.map((tech) => (
-                      <span
-                        key={tech}
-                        className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#F7F7F5] border border-[#DDDDD8] text-xs font-medium text-[#222222]"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Key Highlights */}
-                {project.deliverables && project.deliverables.length > 0 && (
-                  <div className="border-t border-[#EAEAE5] pt-4 space-y-2">
-                    <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block mb-2">
-                      Key Highlights
-                    </span>
-                    <ul className="space-y-1.5 text-xs sm:text-sm text-[#555555]">
-                      {project.deliverables.slice(0, 3).map((item, idx) => (
-                        <li key={idx} className="flex items-start gap-2">
-                          <span className="text-[#111111] select-none font-bold">·</span>
-                          <span className="leading-snug">{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-
             </div>
           </section>
 
           {/* ========================================================================= */}
-          {/* 05 — CASE STUDY NAVIGATION (BETWEEN PROJECTS)                             */}
+          {/* 04 — CASE STUDY NAVIGATION (BETWEEN PROJECTS)                             */}
           {/* ========================================================================= */}
           <nav aria-label="Project Navigation" className="border-t border-[#DDDDD8] pt-10 sm:pt-14">
             <div className="grid grid-cols-2 sm:grid-cols-3 items-center gap-4">

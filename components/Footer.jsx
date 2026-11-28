@@ -65,11 +65,11 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative w-full bg-[#111111] text-[#AAAAAA] overflow-hidden pt-20 sm:pt-28 pb-14 sm:pb-20 border-t border-[#222222]">
+    <footer className="relative w-full bg-[#111111] text-[#AAAAAA] overflow-hidden pt-8 sm:pt-12 pb-7 sm:pb-10 border-t border-[#222222]">
       {/* Subtle Monochrome Ambient Glow */}
       <div
         aria-hidden="true"
-        className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] sm:w-[750px] md:w-[900px] h-[300px] sm:h-[450px] bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-white/[0.04] via-white/[0.01] to-transparent blur-3xl pointer-events-none select-none"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] sm:w-[750px] md:w-[900px] h-[220px] sm:h-[320px] bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-white/[0.04] via-white/[0.01] to-transparent blur-3xl pointer-events-none select-none"
       />
 
       <div className="relative z-10 max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24 flex flex-col items-center text-center">
@@ -78,15 +78,15 @@ export function Footer() {
         <button
           type="button"
           onClick={scrollToTop}
-          className="group focus:outline-none cursor-pointer mb-8 sm:mb-12 transition-transform duration-300 hover:scale-[1.01] active:scale-[0.99]"
+          className="group focus:outline-none cursor-pointer mb-5 sm:mb-7 transition-transform duration-300 hover:scale-[1.01] active:scale-[0.99]"
           aria-label="Scroll to top"
         >
-          <span className="block text-4xl sm:text-6xl md:text-7xl lg:text-[11rem] xl:text-[13rem] font-bold tracking-tighter leading-none select-none text-[#FFFFFF] group-hover:text-[#F7F7F5] transition-colors duration-200">
+          <span className="block text-[clamp(3.5rem,14vw,13rem)] font-bold tracking-tighter leading-none select-none text-[#FFFFFF] group-hover:text-[#F7F7F5] transition-colors duration-200">
             Imran.
           </span>
         </button>
         {/* Circular Social Buttons Row matching form input/card tokens (#161616, #282828) */}
-        <div className="flex items-center justify-center gap-3 sm:gap-4 mb-6">
+        <div className="flex items-center justify-center gap-3 sm:gap-4">
           <a
             href="https://github.com/iimran-dev"
             target="_blank"

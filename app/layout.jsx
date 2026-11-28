@@ -9,6 +9,17 @@ const plusJakarta = Plus_Jakarta_Sans({
   weight: ['400', '500', '600', '700', '800'],
 });
 
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+  viewportFit: 'cover',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#F7F7F5' },
+    { media: '(prefers-color-scheme: dark)', color: '#111111' },
+  ],
+};
+
 export const metadata = {
   title: 'Imran — Product Designer & Frontend Engineer',
   description: 'Independent portfolio of Imran. Designing and engineering thoughtful digital products, design systems, and modern web applications with strategic clarity and production precision.',
