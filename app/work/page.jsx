@@ -38,13 +38,13 @@ export default function WorkPage() {
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
+              className="inline-flex items-center gap-2 text-xs tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
             >
               <ArrowLeft
                 size={14}
                 className="group-hover:-translate-x-1 transition-transform duration-200"
               />
-              <span>Back to Overview</span>
+              <span>Back</span>
             </Link>
           </motion.div>
 
@@ -58,9 +58,6 @@ export default function WorkPage() {
             <h1 className="editorial-h1 text-[#111111] mb-4">
               All Shipped Work
             </h1>
-            <p className="text-base sm:text-lg md:text-xl text-[#555555] font-normal leading-relaxed">
-              Case-study-driven digital products, scalable design systems, and modern frontend architectures engineered for measurable business impact.
-            </p>
           </motion.header>
 
           {/* Projects Presentation List (Editorial Case Studies) */}
@@ -160,7 +157,6 @@ export default function WorkPage() {
             className="mt-28 sm:mt-36 pt-10 border-t border-[#DDDDD8] flex flex-col sm:flex-row sm:items-center justify-between gap-6"
           >
             <div>
-              <span className="eyebrow block mb-1">Collaboration</span>
               <h3 className="text-xl sm:text-2xl font-bold text-[#111111] tracking-tight">
                 Have a project in mind?
               </h3>

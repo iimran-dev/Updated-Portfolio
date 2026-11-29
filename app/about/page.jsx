@@ -22,11 +22,11 @@ const fadeInUp = {
 
 const CAPABILITY_GROUPS = [
   {
-    title: "FRONTEND",
+    title: "Front-End",
     items: ["Next.js", "React 19", "TypeScript", "Tailwind CSS"],
   },
   {
-    title: "INTERFACE & EXPERIENCE",
+    title: "Interfaces & Experiences",
     items: [
       "UI / UX Design",
       "Interactive Prototypes",
@@ -35,11 +35,11 @@ const CAPABILITY_GROUPS = [
     ],
   },
   {
-    title: "BACKEND & DATA",
-    items: ["REST APIs", "Supabase", "PostgreSQL", "Row Level Security"],
+    title: "Data Handling",
+    items: ["REST APIs", "Supabase", "PostgreSQL"],
   },
   {
-    title: "DEPLOYMENT & WORKFLOW",
+    title: "Deployment & Workflow",
     items: ["Vercel", "Git", "GitHub", "Pull Request Workflows"],
   },
 ];
@@ -75,18 +75,14 @@ export default function AboutPage() {
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
+              className="inline-flex items-center gap-2 text-xs tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
             >
               <ArrowLeft
                 size={13}
                 className="group-hover:-translate-x-1 transition-transform duration-200"
               />
-              <span>Back to Overview</span>
+              <span>Back</span>
             </Link>
-
-            <span className="font-mono text-[10px] sm:text-xs uppercase tracking-widest text-[#666666]">
-              About — Profile
-            </span>
           </motion.div>
 
           {/* 01 — INTRODUCTION */}
@@ -168,7 +164,7 @@ export default function AboutPage() {
                       className="border-t border-[#DDDDD8] py-3.5 sm:py-5 flex items-baseline justify-between gap-3 sm:gap-6 group"
                     >
                       <div className="flex items-baseline gap-3 sm:gap-6 lg:gap-8 min-w-0">
-                        <span className="text-[11px] sm:text-xs font-mono text-[#666666] tracking-wider shrink-0 select-none">
+                        <span className="text-[11px] sm:text-xs text-[#666666] tracking-wider shrink-0 select-none">
                           {item.step}
                         </span>
                         <span className="text-xs sm:text-lg lg:text-xl font-medium text-[#111111] tracking-tight group-hover:translate-x-1.5 transition-transform duration-300 leading-snug">
@@ -215,7 +211,7 @@ export default function AboutPage() {
                 >
                   {/* Category Heading */}
                   <div className="pb-2.5 sm:pb-3 border-b border-[#DDDDD8]">
-                    <h3 className="text-[10px] sm:text-xs font-mono font-semibold tracking-widest text-[#555555] uppercase leading-tight">
+                    <h3 className="text-[10px] sm:text-xs font-semibold tracking-widest text-[#555555] uppercase leading-tight">
                       {group.title}
                     </h3>
                   </div>
@@ -267,7 +263,7 @@ export default function AboutPage() {
                   custom={idx * 0.08}
                   className="border-t border-[#DDDDD8] py-4 sm:py-6 lg:py-7 flex flex-row items-baseline gap-4 sm:gap-8 group"
                 >
-                  <span className="text-xs sm:text-sm font-mono text-[#666666] tracking-wider shrink-0 select-none">
+                  <span className="text-xs sm:text-sm text-[#666666] tracking-wider shrink-0 select-none">
                     {item.index}
                   </span>
                   <span className="text-base sm:text-2xl lg:text-3xl font-medium text-[#111111] tracking-tight leading-snug group-hover:translate-x-1.5 transition-transform duration-300">
@@ -313,11 +309,11 @@ export default function AboutPage() {
               custom={3}
               className="mt-12 sm:mt-16 pt-6 sm:pt-8 border-t border-[#DDDDD8] flex flex-row items-center justify-between gap-4"
             >
-              <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#666666] truncate">
+              <span className="text-[10px] sm:text-xs tracking-wider text-[#666666] truncate">
                 Open for select contracts
               </span>
 
-              <div className="flex items-center gap-4 sm:gap-8 font-mono text-[11px] sm:text-xs uppercase tracking-wider shrink-0">
+              <div className="flex items-center gap-4 sm:gap-8 text-[11px] sm:text-xs  tracking-wider shrink-0">
                 <Link
                   href="/work"
                   className="text-[#111111] hover:text-[#555555] inline-flex items-center gap-1 sm:gap-1.5 transition-colors group"

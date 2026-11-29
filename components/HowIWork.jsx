@@ -167,12 +167,6 @@ export function HowIWork() {
         ref={pinnedRef}
         className="relative h-[100dvh] w-full flex flex-col justify-center px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24 max-w-[1140px] mx-auto overflow-hidden select-none"
       >
-        {/* Subtle Top Anchor Header */}
-        <div className="absolute top-8 sm:top-12 left-6 sm:left-10 md:left-14 lg:left-20 xl:left-24 right-6 sm:right-10 md:right-14 lg:right-20 xl:right-24 pb-4 sm:pb-6 border-b border-[#DDDDD8]">
-          <h2 className="text-base sm:text-xl font-semibold tracking-tight text-[#111111]">
-            How I Work
-          </h2>
-        </div>
 
         {/* Minimal Stacked Cards: Title on Left, Description on Right */}
         <div className="relative w-full min-h-[220px] sm:min-h-[240px] md:min-h-[260px]">
