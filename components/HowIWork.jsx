@@ -5,29 +5,29 @@ import { gsap, useGSAP } from "@/lib/gsap";
 
 const STEPS = [
   {
-    title: "Understand",
+    title: "Discover",
     description:
-      "Good products are not built on instinct alone. I research your market, competitors, and user friction points so every technical recommendation is backed by evidence, not guesswork. The result is clearer direction, more confident decisions, and less risk before development begins.",
+      "Understanding the idea, exploring the problem, and researching the possibilities. I focus on finding the right direction before bringing anything to life.",
   },
   {
-    title: "Define",
+    title: "Plan",
     description:
-      "Establishing technical architecture, design tokens, information hierarchy, and success metrics that align engineering velocity directly with product goals. Sharper priorities, clear specifications, and fewer unnecessary iterations.",
+      "Turning ideas into structured plans, defining features, user journeys, and the right technology. Building a clear foundation before development begins.",
   },
   {
     title: "Design",
     description:
-      "High-fidelity interactive prototyping, typographic systems, and micro-interactions designed with craft, clarity, and WCAG AA accessibility by default. Usable React prototypes eliminate guesswork between design and production.",
+      "Crafting clean, intuitive interfaces with thoughtful layouts and meaningful interactions. Balancing visual appeal with usability and purpose.",
   },
   {
-    title: "Build",
+    title: "Develop",
     description:
-      "Writing clean, modular Next.js/React and TypeScript with strict performance targets, zero layout shifts, optimized hydration, and maintainable state models that scale effortlessly as your product grows.",
+      "Bringing designs to life with React, Next.js, and modern web technologies. Writing clean, responsive, and functional code.",
   },
   {
-    title: "Refine",
+    title: "Polish",
     description:
-      "Usability auditing, Core Web Vitals optimization, animation tuning, and production deployment with continuous telemetry, documentation, and seamless developer handoff for long-term maintainability.",
+      "Testing, refining, and optimizing every detail before launch. Making sure everything looks right, works smoothly, and feels complete.",
   },
 ];
 
