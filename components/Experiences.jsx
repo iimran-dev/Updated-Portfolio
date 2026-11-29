@@ -6,7 +6,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 const EXPERIENCES = [
   {
     year: "2026",
-    mode: "ON-SITE",
+    mode: "On-Site",
     company: "Techades eBiz Arena",
     isCurrent: false,
     role: "Frontend Developer Intern",
@@ -15,22 +15,13 @@ const EXPERIENCES = [
   },
   {
     year: "2025",
-    mode: "REMOTE",
+    mode: "Remote",
     company: "AdroIT Technologies",
     isCurrent: false,
     role: "Frontend Developer Intern",
     description: "Built modular React.js components and managed application state across multiple flows. Contributed directly to a Payroll Management System and technical documentation.",
     tags: ["React.js", "State Management", "Payroll System", "Component Architecture"],
-  },
-  {
-    year: "2022",
-    mode: "HYBRID",
-    company: "Happy Basket",
-    isCurrent: false,
-    role: "Social Media Manager",
-    description: "Managed digital brand presence and social content strategy, creating visual assets and communication campaigns across multiple public platforms.",
-    tags: ["Brand Strategy", "Visual Content", "Digital Media"],
-  },
+  }
 ];
 
 export function Experiences() {
@@ -143,7 +134,6 @@ export function Experiences() {
         {/* Section Header */}
         <div className="exp-header flex flex-col sm:flex-row sm:items-end justify-between pb-8 sm:pb-12 border-b border-[#DDDDD8] mb-16 sm:mb-20 gap-4">
           <div>
-            <span className="eyebrow block mb-2">Career Journey</span>
             <h2 className="editorial-h2 text-[#111111]">Work Experience</h2>
           </div>
           <p className="text-sm sm:text-base text-[#555555] max-w-md font-normal leading-relaxed">
@@ -166,12 +156,12 @@ export function Experiences() {
                   <div className="exp-left text-right">
                     {/* Year: Perfectly height-locked to the company title row */}
                     <div className="h-7 sm:h-8 flex items-center justify-end">
-                      <span className="font-mono text-sm sm:text-base font-bold text-[#111111] tracking-tight">
+                      <span className="text-sm sm:text-base font-bold text-[#111111] tracking-tight">
                         {exp.year}
                       </span>
                     </div>
                     {/* Mode: Secondary metadata sitting neatly underneath */}
-                    <span className="block font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-[#888888] font-medium mt-0.5">
+                    <span className="block text-[10px] sm:text-[11px] tracking-wider text-[#888888] font-medium mt-0.5">
                       {exp.mode}
                     </span>
                   </div>

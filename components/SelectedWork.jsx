@@ -32,7 +32,6 @@ export function SelectedWork() {
           className="flex flex-col sm:flex-row sm:items-end justify-between pb-8 sm:pb-12 border-b border-[#DDDDD8] mb-20 sm:mb-28 gap-6"
         >
           <div>
-            <span className="eyebrow block mb-2">Portfolio</span>
             <h2 className="editorial-h2 text-[#111111]">
               Selected Work
             </h2>

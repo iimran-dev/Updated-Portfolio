@@ -65,7 +65,6 @@ export function Services() {
           className="flex flex-col sm:flex-row sm:items-end justify-between pb-8 border-b border-[#DDDDD8] mb-12 sm:mb-14 gap-4"
         >
           <div>
-            <span className="eyebrow block mb-2">Capabilities</span>
             <h2 className="editorial-h2 text-[#111111]">
               Services &amp; Engagement
             </h2>

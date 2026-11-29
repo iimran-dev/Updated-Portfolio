@@ -14,7 +14,6 @@ export function Testimonials() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="pb-8 border-b border-[#DDDDD8] mb-16 sm:mb-20"
         >
-          <span className="eyebrow block mb-2">Endorsement</span>
           <h2 className="editorial-h2 text-[#111111]">
             Client &amp; Collaborator Feedback
           </h2>
@@ -35,7 +34,7 @@ export function Testimonials() {
 
             <footer className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 pt-6 border-t border-[#DDDDD8]">
               <cite className="not-italic font-bold text-base text-[#111111]">
-                Ibrahim Ahmad
+                Abdul Salam
               </cite>
             </footer>
           </blockquote>

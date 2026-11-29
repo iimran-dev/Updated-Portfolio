@@ -70,7 +70,7 @@ export function FinalCTA() {
 
             <div className="pt-8 border-t border-[#282828] space-y-4">
               <div>
-                <span className="text-xs font-mono text-[#777777] uppercase tracking-wider block mb-1">
+                <span className="text-xs text-[#777777] tracking-wider block mb-1">
                   Direct Inquiries
                 </span>
                 <a
@@ -80,15 +80,6 @@ export function FinalCTA() {
                   <Mail size={16} />
                   <span>info.imran.ma@gmail.com</span>
                 </a>
-              </div>
-
-              <div>
-                <span className="text-xs font-mono text-[#777777] uppercase tracking-wider block mb-1">
-                  Availability
-                </span>
-                <p className="text-sm text-[#AAAAAA]">
-                  Accepting select consulting &amp; build partnerships for Q2 / Q3 2026.
-                </p>
               </div>
             </div>
           </motion.div>
@@ -107,7 +98,7 @@ export function FinalCTA() {
 
             <form onSubmit={handleSubmit} className="flex flex-col gap-5">
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="name" className="text-xs font-mono uppercase tracking-wider text-[#888888]">
+                <label htmlFor="name" className="text-xs text-[#888888] tracking-wider block mb-1">
                   Name
                 </label>
                 <input
@@ -122,7 +113,7 @@ export function FinalCTA() {
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="email" className="text-xs font-mono uppercase tracking-wider text-[#888888]">
+                <label htmlFor="email" className="text-xs tracking-wider text-[#888888]">
                   Email Address
                 </label>
                 <input
@@ -138,7 +129,7 @@ export function FinalCTA() {
               </div>
 
               <div className="flex flex-col gap-1.5">
-                <label htmlFor="message" className="text-xs font-mono uppercase tracking-wider text-[#888888]">
+                <label htmlFor="message" className="text-xs tracking-wider text-[#888888]">
                   Project Overview
                 </label>
                 <textarea
