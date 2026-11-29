@@ -1,95 +1,212 @@
 'use client';
 
-import { motion } from "motion/react";
+import { useRef } from "react";
+import { gsap, useGSAP } from "@/lib/gsap";
 
 const STEPS = [
   {
-    number: "01",
     title: "Understand",
-    description: "Deep discovery into business constraints, user friction points, and core value propositions before touching code or pixels.",
+    description:
+      "Good products are not built on instinct alone. I research your market, competitors, and user friction points so every technical recommendation is backed by evidence, not guesswork. The result is clearer direction, more confident decisions, and less risk before development begins.",
   },
   {
-    number: "02",
     title: "Define",
-    description: "Establishing technical architecture, design tokens, information hierarchy, and success metrics that align engineering with product goals.",
+    description:
+      "Establishing technical architecture, design tokens, information hierarchy, and success metrics that align engineering velocity directly with product goals. Sharper priorities, clear specifications, and fewer unnecessary iterations.",
   },
   {
-    number: "03",
     title: "Design",
-    description: "High-fidelity interactive prototyping, typographic systems, and micro-interactions designed with obsessive attention to craft.",
+    description:
+      "High-fidelity interactive prototyping, typographic systems, and micro-interactions designed with craft, clarity, and WCAG AA accessibility by default. Usable React prototypes eliminate guesswork between design and production.",
   },
   {
-    number: "04",
     title: "Build",
-    description: "Writing clean, modern Next.js/React and TypeScript with strict performance targets, zero layout shifts, and WCAG AA accessibility.",
+    description:
+      "Writing clean, modular Next.js/React and TypeScript with strict performance targets, zero layout shifts, optimized hydration, and maintainable state models that scale effortlessly as your product grows.",
   },
   {
-    number: "05",
     title: "Refine",
-    description: "Usability auditing, Core Web Vitals optimization, animation tuning, and production deployment with continuous telemetry.",
+    description:
+      "Usability auditing, Core Web Vitals optimization, animation tuning, and production deployment with continuous telemetry, documentation, and seamless developer handoff for long-term maintainability.",
   },
 ];
 
 export function HowIWork() {
+  const containerRef = useRef(null);
+  const pinnedRef = useRef(null);
+  const cardsRef = useRef([]);
+
+  useGSAP(
+    () => {
+      if (!containerRef.current || !pinnedRef.current) return;
+
+      const cards = cardsRef.current.filter(Boolean);
+      const totalSteps = cards.length;
+
+      const mm = gsap.matchMedia();
+
+      // Mobile viewport: swift, comfortable scroll with minimal thumb fatigue
+      mm.add("(max-width: 767px)", () => {
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: containerRef.current,
+            start: "top top",
+            end: () => `+=${totalSteps * 35}%`,
+            pin: pinnedRef.current,
+            scrub: 0.4,
+            anticipatePin: 1,
+            invalidateOnRefresh: true,
+          },
+        });
+
+        cards.forEach((card, i) => {
+          if (i > 0) {
+            tl.to(
+              cards[i - 1],
+              {
+                opacity: 0,
+                y: -14,
+                filter: "blur(4px)",
+                autoAlpha: 0,
+                duration: 0.5,
+                ease: "power2.inOut",
+              },
+              `step-${i}`
+            );
+
+            tl.fromTo(
+              card,
+              {
+                opacity: 0,
+                y: 14,
+                filter: "blur(4px)",
+                autoAlpha: 0,
+              },
+              {
+                opacity: 1,
+                y: 0,
+                filter: "blur(0px)",
+                autoAlpha: 1,
+                duration: 0.5,
+                ease: "power2.inOut",
+              },
+              `step-${i}`
+            );
+          }
+
+          // Shorter, comfortable reading hold window before next transition
+          tl.to({}, { duration: 0.25 });
+        });
+      });
+
+      // Desktop & Tablet viewport: smooth and fluid pacing without dragging
+      mm.add("(min-width: 768px)", () => {
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: containerRef.current,
+            start: "top top",
+            end: () => `+=${totalSteps * 50}%`,
+            pin: pinnedRef.current,
+            scrub: 0.5,
+            anticipatePin: 1,
+            invalidateOnRefresh: true,
+          },
+        });
+
+        cards.forEach((card, i) => {
+          if (i > 0) {
+            tl.to(
+              cards[i - 1],
+              {
+                opacity: 0,
+                y: -18,
+                filter: "blur(4px)",
+                autoAlpha: 0,
+                duration: 0.6,
+                ease: "power2.inOut",
+              },
+              `step-${i}`
+            );
+
+            tl.fromTo(
+              card,
+              {
+                opacity: 0,
+                y: 18,
+                filter: "blur(4px)",
+                autoAlpha: 0,
+              },
+              {
+                opacity: 1,
+                y: 0,
+                filter: "blur(0px)",
+                autoAlpha: 1,
+                duration: 0.6,
+                ease: "power2.inOut",
+              },
+              `step-${i}`
+            );
+          }
+
+          // Balanced reading pause between steps
+          tl.to({}, { duration: 0.3 });
+        });
+      });
+    },
+    { scope: containerRef }
+  );
+
   return (
-    <section id="methodology" className="w-full py-24 sm:py-32 border-t border-[#DDDDD8] bg-[#F7F7F5]">
-      <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
-        
-        {/* Section Header with Motion Reveal */}
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, margin: "-60px" }}
-          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16 sm:mb-24 pb-8 border-b border-[#DDDDD8]"
-        >
-          <div className="lg:col-span-5">
-            <span className="eyebrow block mb-2">Methodology</span>
-            <h2 className="editorial-h2 text-[#111111]">
-              How I Work
-            </h2>
-          </div>
-          <div className="lg:col-span-7 flex items-end">
-            <p className="text-base sm:text-lg text-[#555555] max-w-xl font-normal leading-relaxed">
-              A structured, transparent engineering and design methodology designed to eliminate ambiguity, 
-              ship rapidly, and maintain uncompromised craft from day one.
-            </p>
-          </div>
-        </motion.div>
-
-        {/* Numbered Steps List */}
-        <div className="flex flex-col divide-y divide-[#DDDDD8]">
-          {STEPS.map((step, idx) => (
-            <motion.div
-              key={step.number}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: idx * 0.08, ease: [0.16, 1, 0.3, 1] }}
-              className="py-10 sm:py-14 grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-10 items-baseline group"
-            >
-              <div className="md:col-span-2">
-                <span className="text-xs sm:text-sm font-mono font-semibold tracking-wider text-[#858585] group-hover:text-[#111111] transition-colors">
-                  {step.number}
-                </span>
-              </div>
-
-              <div className="md:col-span-4">
-                <h3 className="text-2xl sm:text-3xl font-bold text-[#111111] tracking-tight group-hover:translate-x-1 transition-transform duration-200">
-                  {step.title}
-                </h3>
-              </div>
-
-              <div className="md:col-span-6">
-                <p className="text-base sm:text-lg text-[#555555] leading-relaxed max-w-xl">
-                  {step.description}
-                </p>
-              </div>
-            </motion.div>
-          ))}
+    <section
+      id="how-i-work"
+      ref={containerRef}
+      className="relative w-full border-t border-[#DDDDD8] bg-[#F7F7F5]"
+    >
+      {/* Pinned Viewport Container */}
+      <div
+        ref={pinnedRef}
+        className="relative h-[100dvh] w-full flex flex-col justify-center px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24 max-w-[1140px] mx-auto overflow-hidden select-none"
+      >
+        {/* Subtle Top Anchor Header */}
+        <div className="absolute top-8 sm:top-12 left-6 sm:left-10 md:left-14 lg:left-20 xl:left-24 right-6 sm:right-10 md:right-14 lg:right-20 xl:right-24 pb-4 sm:pb-6 border-b border-[#DDDDD8]">
+          <h2 className="text-base sm:text-xl font-semibold tracking-tight text-[#111111]">
+            How I Work
+          </h2>
         </div>
 
+        {/* Minimal Stacked Cards: Title on Left, Description on Right */}
+        <div className="relative w-full min-h-[220px] sm:min-h-[240px] md:min-h-[260px]">
+          {STEPS.map((step, idx) => (
+            <div
+              key={step.title}
+              ref={(el) => (cardsRef.current[idx] = el)}
+              className="absolute inset-0 w-full flex flex-col justify-center"
+              style={{
+                opacity: idx === 0 ? 1 : 0,
+                visibility: idx === 0 ? "visible" : "hidden",
+              }}
+            >
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 lg:gap-16 items-start md:items-center">
+                {/* Left Side: Bold Title */}
+                <div className="md:col-span-5 text-left">
+                  <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-[#111111] leading-[1.08]">
+                    {step.title}
+                  </h3>
+                </div>
+
+                {/* Right Side: Description */}
+                <div className="md:col-span-7 text-left">
+                  <p className="text-base sm:text-lg md:text-xl text-[#555555] font-normal leading-relaxed max-w-xl">
+                    {step.description}
+                  </p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
 }
+
+export default HowIWork;

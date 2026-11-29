@@ -40,6 +40,7 @@ const SERVICES = [
   },
 ];
 
+export { HowIWork } from './HowIWork';
 export function Services() {
   const lenis = useLenis();
 
