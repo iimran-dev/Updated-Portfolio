@@ -56,10 +56,10 @@ export default function ServicesPage() {
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs font-mono tracking-widest text-[#555555] hover:text-[#111111] uppercase transition-colors"
+              className="inline-flex items-center gap-2 text-xs tracking-widest text-[#555555] hover:text-[#111111] transition-colors"
             >
               <ArrowLeft size={14} />
-              <span>Back to Overview</span>
+              <span>Back</span>
             </Link>
           </motion.div>
 
@@ -152,9 +152,6 @@ export default function ServicesPage() {
             className="pt-10 border-t border-[#DDDDD8] flex flex-col sm:flex-row sm:items-center justify-between gap-6"
           >
             <div>
-              <span className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-[#777777] block mb-1">
-                Collaboration
-              </span>
               <h3 className="text-xl sm:text-2xl font-bold text-[#111111] tracking-tight">
                 Ready to start a project?
               </h3>

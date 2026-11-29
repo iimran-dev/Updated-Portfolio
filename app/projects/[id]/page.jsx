@@ -41,7 +41,7 @@ export default async function ProjectDetailPage({ params }) {
           <div className="flex items-center justify-between pb-5 sm:pb-6 border-b border-[#DDDDD8] mb-8 sm:mb-10">
             <Link
               href="/work"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
+              className="inline-flex items-center gap-2 text-xs tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
             >
               <ArrowLeft
                 size={14}
@@ -49,10 +49,6 @@ export default async function ProjectDetailPage({ params }) {
               />
               <span>Back to All Work</span>
             </Link>
-
-            <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#666666]">
-              {project.category}
-            </span>
           </div>
 
           {/* ========================================================================= */}
@@ -73,7 +69,7 @@ export default async function ProjectDetailPage({ params }) {
             <div className="mt-8 pt-6 border-t border-[#DDDDD8] flex flex-wrap items-center justify-between gap-y-4 gap-x-8">
               <div className="flex flex-wrap items-center gap-6 sm:gap-10">
                 <div>
-                  <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block mb-0.5">
+                  <span className="text-[10px] sm:text-xs tracking-wider text-[#777777] block mb-0.5">
                     Role
                   </span>
                   <p className="text-xs sm:text-sm font-medium text-[#111111]">
@@ -82,7 +78,7 @@ export default async function ProjectDetailPage({ params }) {
                 </div>
 
                 <div>
-                  <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block mb-0.5">
+                  <span className="text-[10px] sm:text-xs tracking-wider text-[#777777] block mb-0.5">
                     Timeline
                   </span>
                   <p className="text-xs sm:text-sm font-medium text-[#111111]">
@@ -91,7 +87,7 @@ export default async function ProjectDetailPage({ params }) {
                 </div>
 
                 <div>
-                  <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] block mb-0.5">
+                  <span className="text-[10px] sm:text-xs tracking-wider text-[#777777] block mb-0.5">
                     Status
                   </span>
                   <p className="text-xs sm:text-sm font-medium text-[#111111]">
@@ -142,9 +138,7 @@ export default async function ProjectDetailPage({ params }) {
             </div>
           )}
 
-          {/* ========================================================================= */}
-          {/* 03 — EDITORIAL STORY & OUTCOME: Minimal, Focused & Title-Free             */}
-          {/* ========================================================================= */}
+
           <section className="border-t border-[#DDDDD8] py-10 sm:py-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
 
@@ -178,7 +172,7 @@ export default async function ProjectDetailPage({ params }) {
                         {project.outcome.metric}
                       </div>
                       {project.outcome.metricLabel && (
-                        <span className="text-xs font-mono uppercase tracking-wider text-[#666666] block mt-1">
+                        <span className="text-xs tracking-wider text-[#666666] block mt-1">
                           {project.outcome.metricLabel}
                         </span>
                       )}
@@ -210,7 +204,7 @@ export default async function ProjectDetailPage({ params }) {
                       <ArrowLeft size={15} className="group-hover:-translate-x-0.5 transition-transform duration-200" />
                     </span>
                     <div className="flex flex-col min-w-0">
-                      <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] leading-none mb-1">
+                      <span className="text-[10px] sm:text-xs tracking-wider text-[#777777] leading-none mb-1">
                         Previous
                       </span>
                       <span className="text-xs sm:text-sm font-semibold text-[#111111] group-hover:text-[#555555] transition-colors truncate max-w-[110px] sm:max-w-[160px] md:max-w-xs leading-snug">
@@ -227,7 +221,7 @@ export default async function ProjectDetailPage({ params }) {
               <div className="hidden sm:flex justify-center">
                 <Link
                   href="/work"
-                  className="inline-flex items-center px-4 py-2 rounded-full border border-[#DDDDD8] bg-[#FFFFFF] hover:border-[#111111] text-xs font-mono uppercase tracking-widest text-[#555555] hover:text-[#111111] transition-all duration-200 shadow-2xs"
+                  className="inline-flex items-center px-4 py-2 rounded-full border border-[#DDDDD8] bg-[#FFFFFF] hover:border-[#111111] text-xs tracking-widest text-[#555555] hover:text-[#111111] transition-all duration-200 shadow-2xs"
                 >
                   All Work
                 </Link>
@@ -241,7 +235,7 @@ export default async function ProjectDetailPage({ params }) {
                     className="group inline-flex items-center gap-3 text-right"
                   >
                     <div className="flex flex-col items-end min-w-0">
-                      <span className="text-[10px] sm:text-xs font-mono uppercase tracking-wider text-[#777777] leading-none mb-1">
+                      <span className="text-[10px] sm:text-xs tracking-wider text-[#777777] leading-none mb-1">
                         Next
                       </span>
                       <span className="text-xs sm:text-sm font-semibold text-[#111111] group-hover:text-[#555555] transition-colors truncate max-w-[110px] sm:max-w-[160px] md:max-w-xs leading-snug">
