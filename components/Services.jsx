@@ -53,7 +53,7 @@ export function Services() {
   };
 
   return (
-    <section id="services" className="w-full py-20 sm:py-28 border-t border-[#DDDDD8] bg-[#F7F7F5]">
+    <section id="services" className="w-full py-12 sm:py-16 border-t border-[#DDDDD8] bg-[#F7F7F5]">
       <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
         
         {/* Section Header */}
@@ -62,7 +62,7 @@ export function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, margin: "-60px" }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-col sm:flex-row sm:items-end justify-between pb-8 border-b border-[#DDDDD8] mb-12 sm:mb-14 gap-4"
+          className="flex flex-col sm:flex-row sm:items-end justify-between pb-6 border-b border-[#DDDDD8] mb-8 sm:mb-10 gap-4"
         >
           <div>
             <h2 className="editorial-h2 text-[#111111]">

@@ -40,7 +40,7 @@ export function FinalCTA() {
   };
 
   return (
-    <section id="contact" className="w-full bg-[#111111] text-[#F7F7F5] py-28 sm:py-36 overflow-hidden">
+    <section id="contact" className="w-full bg-[#111111] text-[#F7F7F5] py-16 sm:py-20 overflow-hidden">
       <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">

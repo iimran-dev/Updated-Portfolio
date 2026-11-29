@@ -34,11 +34,11 @@ export default async function ProjectDetailPage({ params }) {
     <div className="min-h-screen bg-[#F7F7F5] text-[#111111] selection:bg-[#111111] selection:text-[#FFFFFF] font-sans">
       <Nav />
 
-      <main id="main-content" className="pt-28 sm:pt-36 lg:pt-40 pb-20 sm:pb-28">
+      <main id="main-content" className="pt-24 sm:pt-28 lg:pt-32 pb-14 sm:pb-20">
         <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
 
           {/* Top Breadcrumb Bar */}
-          <div className="flex items-center justify-between pb-6 sm:pb-8 border-b border-[#DDDDD8] mb-10 sm:mb-14">
+          <div className="flex items-center justify-between pb-5 sm:pb-6 border-b border-[#DDDDD8] mb-8 sm:mb-10">
             <Link
               href="/work"
               className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#555555] hover:text-[#111111] transition-colors group"
@@ -58,7 +58,7 @@ export default async function ProjectDetailPage({ params }) {
           {/* ========================================================================= */}
           {/* 01 — HERO HEADER: Streamlined, Editorial & Focused                       */}
           {/* ========================================================================= */}
-          <header className="mb-10 sm:mb-14">
+          <header className="mb-8 sm:mb-10">
             <div className="max-w-3xl space-y-4">
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#111111] leading-[1.08]">
                 {project.title}
@@ -118,7 +118,7 @@ export default async function ProjectDetailPage({ params }) {
           {/* 02 — HERO VISUAL: Clean Showcase (Uncropped Natural Aspect Ratio)         */}
           {/* ========================================================================= */}
           {project.images && project.images.length > 0 && (
-            <div className="space-y-8 sm:space-y-12 mb-14 sm:mb-20">
+            <div className="space-y-8 sm:space-y-12 mb-10 sm:mb-14">
               {project.images.map((image, idx) => (
                 <figure key={idx}>
                   <div className="w-full rounded-2xl overflow-hidden border border-[#DDDDD8] bg-[#FFFFFF] shadow-xs">
@@ -145,7 +145,7 @@ export default async function ProjectDetailPage({ params }) {
           {/* ========================================================================= */}
           {/* 03 — EDITORIAL STORY & OUTCOME: Minimal, Focused & Title-Free             */}
           {/* ========================================================================= */}
-          <section className="border-t border-[#DDDDD8] py-12 sm:py-16">
+          <section className="border-t border-[#DDDDD8] py-10 sm:py-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
 
               {/* Left Column: Direct Project Narrative & Tech Badges */}
@@ -196,7 +196,7 @@ export default async function ProjectDetailPage({ params }) {
           {/* ========================================================================= */}
           {/* 04 — CASE STUDY NAVIGATION (BETWEEN PROJECTS)                             */}
           {/* ========================================================================= */}
-          <nav aria-label="Project Navigation" className="border-t border-[#DDDDD8] pt-10 sm:pt-14">
+          <nav aria-label="Project Navigation" className="border-t border-[#DDDDD8] pt-8 sm:pt-10">
             <div className="grid grid-cols-2 sm:grid-cols-3 items-center gap-4">
 
               {/* Previous Project */}

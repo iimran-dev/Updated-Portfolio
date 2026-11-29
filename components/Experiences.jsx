@@ -128,11 +128,11 @@ export function Experiences() {
     <section
       id="experience"
       ref={containerRef}
-      className="w-full py-20 sm:py-28 border-t border-[#DDDDD8] bg-[#F7F7F5]"
+      className="w-full py-12 sm:py-16 border-t border-[#DDDDD8] bg-[#F7F7F5]"
     >
       <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
         {/* Section Header */}
-        <div className="exp-header flex flex-col sm:flex-row sm:items-end justify-between pb-8 sm:pb-12 border-b border-[#DDDDD8] mb-16 sm:mb-20 gap-4">
+        <div className="exp-header flex flex-col sm:flex-row sm:items-end justify-between pb-6 sm:pb-8 border-b border-[#DDDDD8] mb-10 sm:mb-12 gap-4">
           <div>
             <h2 className="editorial-h2 text-[#111111]">Work Experience</h2>
           </div>
@@ -185,7 +185,7 @@ export function Experiences() {
                   </div>
 
                   {/* Right Content: Details & Narrative */}
-                  <div className={`exp-content ${isLast ? "pb-4 sm:pb-6" : "pb-12 sm:pb-16"}`}>
+                  <div className={`exp-content ${isLast ? "pb-2 sm:pb-4" : "pb-8 sm:pb-10"}`}>
                     {/* Company Name & Current Badge: Centered in the exact same h-7 sm:h-8 box */}
                     <div className="h-7 sm:h-8 flex items-center gap-2.5">
                       <h3 className="text-lg sm:text-xl font-bold text-[#111111] tracking-tight leading-none">

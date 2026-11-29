@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 
 export function Testimonials() {
   return (
-    <section className="w-full py-24 sm:py-32 border-t border-[#DDDDD8] bg-[#F7F7F5]">
+    <section className="w-full py-12 sm:py-16 border-t border-[#DDDDD8] bg-[#F7F7F5]">
       <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
         
         <motion.div
@@ -12,7 +12,7 @@ export function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, margin: "-60px" }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="pb-8 border-b border-[#DDDDD8] mb-16 sm:mb-20"
+          className="pb-6 border-b border-[#DDDDD8] mb-8 sm:mb-10"
         >
           <h2 className="editorial-h2 text-[#111111]">
             Client &amp; Collaborator Feedback

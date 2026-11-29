@@ -20,7 +20,7 @@ const cardVariants = {
 
 export function SelectedWork() {
   return (
-    <section id="work" className="w-full py-20 sm:py-28 lg:py-36">
+    <section id="work" className="w-full py-12 sm:py-16 lg:py-20">
       <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
 
         {/* Section Header */}
@@ -29,7 +29,7 @@ export function SelectedWork() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, margin: "-60px" }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-col sm:flex-row sm:items-end justify-between pb-8 sm:pb-12 border-b border-[#DDDDD8] mb-20 sm:mb-28 gap-6"
+          className="flex flex-col sm:flex-row sm:items-end justify-between pb-6 sm:pb-8 border-b border-[#DDDDD8] mb-10 sm:mb-14 gap-6"
         >
           <div>
             <h2 className="editorial-h2 text-[#111111]">
@@ -43,7 +43,7 @@ export function SelectedWork() {
         </motion.div>
 
         {/* Editorial Case Study Chapters */}
-        <div className="flex flex-col gap-28 sm:gap-36 lg:gap-44">
+        <div className="flex flex-col gap-14 sm:gap-20 lg:gap-24">
           {projects.slice(0, 2).map((project, idx) => {
             const isReversed = idx % 2 === 1;
             const numString = `0${idx + 1}`;

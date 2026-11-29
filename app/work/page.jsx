@@ -26,7 +26,7 @@ export default function WorkPage() {
       {/* Global Header Navigation */}
       <Nav />
 
-      <main id="main-content" className="pt-28 sm:pt-36 lg:pt-40 pb-20 sm:pb-32">
+      <main id="main-content" className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-24">
         <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
           
           {/* Top Breadcrumb Bar */}
@@ -34,7 +34,7 @@ export default function WorkPage() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="flex items-center justify-between pb-6 sm:pb-8 border-b border-[#DDDDD8] mb-12 sm:mb-16"
+            className="flex items-center justify-between pb-5 sm:pb-6 border-b border-[#DDDDD8] mb-8 sm:mb-10"
           >
             <Link
               href="/"
@@ -53,7 +53,7 @@ export default function WorkPage() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-            className="max-w-3xl mb-20 sm:mb-28"
+            className="max-w-3xl mb-12 sm:mb-16"
           >
             <h1 className="editorial-h1 text-[#111111] mb-4">
               All Shipped Work
@@ -64,7 +64,7 @@ export default function WorkPage() {
           </motion.header>
 
           {/* Projects Presentation List (Editorial Case Studies) */}
-          <div className="flex flex-col gap-28 sm:gap-36 lg:gap-44">
+          <div className="flex flex-col gap-16 sm:gap-20 lg:gap-24">
             {projects.map((project, idx) => {
               const isReversed = idx % 2 === 1;
               const numString = `0${idx + 1}`;

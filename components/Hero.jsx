@@ -47,7 +47,7 @@ export function Hero() {
   const words = headlineText.split(" ");
 
   return (
-    <section id="top" className="w-full pt-20 sm:pt-28 pb-14 sm:pb-20">
+    <section id="top" className="w-full pt-16 sm:pt-20 pb-10 sm:pb-12">
       <div className="max-w-[1140px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 xl:px-24">
         
         {/* Eyebrow Descriptor with Motion */}
